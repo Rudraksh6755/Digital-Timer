@@ -1,0 +1,133 @@
+/* Write your CSS here */
+.digital-timer-bg {
+  background-color: #cffcf1;
+  min-height: 100vh;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.heading {
+  color: #0f172a;
+  font-family: 'Roboto';
+  margin-bottom: 20px;
+}
+
+.timer-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 16px 0px #bfbfbf;
+}
+
+.timer-display {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/digital-timer-elapsed-bg.png');
+  background-size: cover;
+  background-position: center;
+  height: 300px;
+  width: 300px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 150px;
+  margin-right: 30px;
+}
+
+.time {
+  background-color: #ffffff;
+  height: 120px;
+  width: 120px;
+  border-radius: 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.time h1 {
+  color: #00d9f5;
+  font-family: 'Roboto';
+  margin: 0;
+}
+
+.time p {
+  color: #1e293b;
+  font-family: 'Roboto';
+  margin: 0;
+  font-weight: bold;
+}
+
+.controls-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.start-reset-container {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.control-btn {
+  background-color: transparent;
+  border: none;
+  display: flex;
+  align-items: center;
+  margin-right: 20px;
+  cursor: pointer;
+}
+
+.control-btn img {
+  width: 30px;
+  margin-right: 5px;
+}
+
+.control-btn p {
+  font-family: 'Roboto';
+  color: #1e293b;
+  font-size: 18px;
+}
+
+.limit-label {
+  font-family: 'Roboto';
+  color: #1e293b;
+  margin-bottom: 10px;
+}
+
+.limit-controller {
+  display: flex;
+  align-items: center;
+}
+
+.limit-btn {
+  background-color: transparent;
+  border: none;
+  font-size: 30px;
+  font-weight: bold;
+  color: #1e293b;
+  cursor: pointer;
+}
+
+.limit-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.limit-value {
+  background-color: #defafe;
+  padding: 10px 25px;
+  border-radius: 8px;
+  margin: 0 15px;
+}
+
+.limit-value p {
+  margin: 0;
+  font-family: 'Roboto';
+  font-weight: bold;
+  color: #0f172a;
+}
